@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="edu.aramco.aspnet.api/edu.aramco.aspnet.api.csproj" />
+  <Project Path="edu.aramco.aspnet.domainEntities/edu.aramco.aspnet.domainEntities.csproj" Id="51454a28-e5b5-40d7-840b-06108b1b90b4" />
+</Solution>

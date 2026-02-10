@@ -1,0 +1,6 @@
+@edu.aramco.aspnet.api_HostAddress = http://localhost:5094
+
+GET {{edu.aramco.aspnet.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
